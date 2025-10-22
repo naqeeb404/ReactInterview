@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "question": "What is the purpose of the useEffect hook in React?",
+    "options": [
+      "To store component state data",
+      "To perform side effects in functional components",
+      "To handle form input changes",
+      "To create new components"
+    ],
+    "correctAnswer": "To perform side effects in functional components"
+  },
+  {
+    "id": 2,
+    "question": "Which method is used to create a new array from an existing array in JavaScript?",
+    "options": [
+      "Array.push()",
+      "Array.splice()",
+      "Array.map()",
+      "Array.pop()"
+    ],
+    "correctAnswer": "Array.map()"
+  },
+  {
+    "id": 3,
+    "question": "What will happen if you call setState() inside render() in a React component?",
+    "options": [
+      "It will update the component state once",
+      "It will throw an error and crash",
+      "It will cause an infinite re-render loop",
+      "It will reset the state to default"
+    ],
+    "correctAnswer": "It will cause an infinite re-render loop"
+  },
+  {
+    "id": 4,
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": [
+      "var",
+      "let",
+      "const",
+      "define"
+    ],
+    "correctAnswer": "const"
+  },
+  {
+    "id": 5,
+    "question": "In React, what is the virtual DOM?",
+    "options": [
+      "A direct copy of the real DOM stored in memory",
+      "A lightweight JavaScript object that represents the real DOM",
+      "A tool for optimizing CSS rendering",
+      "A database for storing component data"
+    ],
+    "correctAnswer": "A lightweight JavaScript object that represents the real DOM"
+  }
+]
